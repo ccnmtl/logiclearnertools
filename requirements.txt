@@ -22,7 +22,7 @@ pep8==1.7.1
 pyflakes==4.1.0
 pycodestyle==2.15.0
 levenshtein==0.27.6
-rapidfuzz==3.14.6
+rapidfuzz==3.14.7
 importlib-metadata<10.3  # for flake8
 
 --extra-index-url https://download.pytorch.org/whl/cpu
